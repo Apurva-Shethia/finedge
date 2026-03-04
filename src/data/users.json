@@ -1,0 +1,22 @@
+[
+  {
+    "_id": "60d0fe4f5311236168a109ca",
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "preferences": {
+      "currency": "USD",
+      "language": "en"
+    },
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "60d0fe4f5311236168a109cb",
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "preferences": {
+      "currency": "EUR",
+      "language": "en"
+    },
+    "createdAt": "2026-01-15T00:00:00.000Z"
+  }
+]

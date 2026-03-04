@@ -1,0 +1,52 @@
+[
+  {
+    "_id": "60d0fe4f5311236168a109cc",
+    "userId": "60d0fe4f5311236168a109ca",
+    "type": "income",
+    "category": "salary",
+    "amount": 5000,
+    "description": "Monthly salary",
+    "date": "2026-02-01T00:00:00.000Z",
+    "tags": []
+  },
+  {
+    "_id": "60d0fe4f5311236168a109cd",
+    "userId": "60d0fe4f5311236168a109ca",
+    "type": "expense",
+    "category": "food",
+    "amount": 120.50,
+    "description": "Grocery shopping at Walmart",
+    "date": "2026-02-05T00:00:00.000Z",
+    "tags": ["groceries"]
+  },
+  {
+    "_id": "60d0fe4f5311236168a109ce",
+    "userId": "60d0fe4f5311236168a109ca",
+    "type": "expense",
+    "category": "transport",
+    "amount": 45,
+    "description": "Monthly bus pass",
+    "date": "2026-02-06T00:00:00.000Z",
+    "tags": ["commute"]
+  },
+  {
+    "_id": "60d0fe4f5311236168a109cf",
+    "userId": "60d0fe4f5311236168a109ca",
+    "type": "expense",
+    "category": "entertainment",
+    "amount": 15.99,
+    "description": "Netflix subscription",
+    "date": "2026-02-10T00:00:00.000Z",
+    "tags": ["streaming"]
+  },
+  {
+    "_id": "60d0fe4f5311236168a109d0",
+    "userId": "60d0fe4f5311236168a109ca",
+    "type": "income",
+    "category": "freelance",
+    "amount": 800,
+    "description": "Freelance project payment",
+    "date": "2026-02-15T00:00:00.000Z",
+    "tags": []
+  }
+]
